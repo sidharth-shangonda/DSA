@@ -338,6 +338,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sidharth-shangonda/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sidharth-shangonda/DSA/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sidharth-shangonda/DSA/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sidharth-shangonda/DSA/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3876-construct-uniform-parity-array-ii](https://github.com/sidharth-shangonda/DSA/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/sidharth-shangonda/DSA/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/sidharth-shangonda/DSA/tree/main/3904-smallest-stable-index-ii/) | Medium |
@@ -879,6 +880,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3483-unique-3-digit-even-numbers](https://github.com/sidharth-shangonda/DSA/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3499-maximize-active-section-with-trade-i](https://github.com/sidharth-shangonda/DSA/tree/main/3499-maximize-active-section-with-trade-i/) | Medium |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/sidharth-shangonda/DSA/tree/main/3514-number-of-unique-xor-triplets-ii/) | Medium |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sidharth-shangonda/DSA/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
