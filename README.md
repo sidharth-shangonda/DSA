@@ -44,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3870-count-commas-in-range](https://github.com/sidharth-shangonda/DSA/tree/main/3870-count-commas-in-range/) | Easy |
 | [3871-count-commas-in-range-ii](https://github.com/sidharth-shangonda/DSA/tree/main/3871-count-commas-in-range-ii/) | Medium |
 | [3876-construct-uniform-parity-array-ii](https://github.com/sidharth-shangonda/DSA/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/sidharth-shangonda/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 | [3945-digit-frequency-score](https://github.com/sidharth-shangonda/DSA/tree/main/3945-digit-frequency-score/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -538,6 +539,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sidharth-shangonda/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/sidharth-shangonda/DSA/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/sidharth-shangonda/DSA/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3894-traffic-signal-color](https://github.com/sidharth-shangonda/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/sidharth-shangonda/DSA/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
@@ -903,6 +905,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/sidharth-shangonda/DSA/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sidharth-shangonda/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sidharth-shangonda/DSA/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3894-traffic-signal-color](https://github.com/sidharth-shangonda/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
